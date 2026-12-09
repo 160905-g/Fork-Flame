@@ -1,0 +1,96 @@
+:root {
+    --primary-color: #FF6B35; /* Vibrant Orange */
+    --secondary-color: #00B8A9; /* Teal */
+    --background-color: #F6F7D7; /* Soft Cream */
+    --accent-color: #FF9A00; /* Warm Yellow */
+    --text-color: #333333; /* Dark Charcoal */
+    --navbar-color: #00A896; 
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background: url('../food-pattern2.jpg') no-repeat;
+    background-size: cover;
+}
+
+.container {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    width: 400px;
+
+}
+input:focus{
+    border: none;
+    outline:1px solid var(--accent-color)   ;
+}
+
+h1 {
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+    color: var(--primary-color);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input, button {
+    margin-bottom: 1rem;
+    padding: 1rem;
+    border: 1px solid var(--secondary-color);
+    border-radius: 3px;
+}
+
+label {
+    font-weight: bold;
+}
+
+button {
+    background-color: var(--secondary-color);
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: var(--navbar-color);
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+a {
+    color: var(--accent-color);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Add these new styles at the end of the file */
+#signupForm input {
+    margin-bottom: 1rem;
+}
+
+.options {
+    text-align: center;
+}
+
+.options a {
+    color: var(--accent-color);
+}
